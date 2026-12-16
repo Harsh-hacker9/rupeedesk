@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+build/
+next-env.d.ts
+
+# local env files (never commit secrets)
+.env
+.env*
+!.env.example
+
+# runtime data and local tooling
+data/
+.vercel/
+.firebase/
+.mkorder.mjs
+
+# logs
+*.log
+npm-debug.log*
+
+# typescript
+*.tsbuildinfo
+
+# android build output and signing keys
+android/observer/build/
+android/observer/.gradle/
+android/observer/*.keystore
+*.apk.idsig
+
+# system files
+.DS_Store
+Thumbs.db
